@@ -403,3 +403,15 @@ body.imp .big{background:linear-gradient(160deg,#7B45A8,#4A2370);border-bottom:0
 .salok{background:#0A6E84;color:#fff}.salno{background:#fff;color:#555;border:1.5px solid #bbb}
 .salres{margin-bottom:14px}.salres .v{font-size:24px;font-weight:800;margin:4px 0 8px}
 .salli{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line,#eee);font-size:14px}
+
+/* Corregir compra a fiado */
+.row.tocable{cursor:pointer}
+.row.tocable:active{background:#FBEFF1}
+.row .cmas{color:var(--mu);font-size:20px;flex:0 0 auto}
+.row.tach .g>b,.row.tach>b{text-decoration:line-through;color:var(--mu)}
+.row.tach .detv{color:var(--mu)}
+.tag.fmarca{background:#8E1B24;color:#fff;margin-top:6px;white-space:normal;line-height:1.35}
+.btn.sec.peligro{background:#fff;color:var(--no);border:1.5px solid var(--no)}
+.btn.peligro-f{background:var(--no);border-bottom:0}
+.txt-no{color:var(--no)}
+button.row.pcli{text-align:left;background:none;border:0;border-bottom:1px solid #F1E3E0;font:inherit;color:inherit;cursor:pointer}
