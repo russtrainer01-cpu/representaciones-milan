@@ -415,3 +415,4 @@ body.imp .big{background:linear-gradient(160deg,#7B45A8,#4A2370);border-bottom:0
 .btn.peligro-f{background:var(--no);border-bottom:0}
 .txt-no{color:var(--no)}
 button.row.pcli{text-align:left;background:none;border:0;border-bottom:1px solid #F1E3E0;font:inherit;color:inherit;cursor:pointer}
+.ppd-r{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px;background:#fff}.ppd-r .g{flex:1;min-width:0}.ppd-in{display:flex;align-items:center;gap:6px;width:130px;flex:none;font-weight:700;color:var(--dark)}.ppd-in .inp{margin:0}.ppd-t{margin:10px 2px}.ppd-luego{display:block;margin:10px auto 0}
